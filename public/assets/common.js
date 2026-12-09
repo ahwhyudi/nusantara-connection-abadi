@@ -1,0 +1,1 @@
+const year=document.querySelectorAll('[data-year]');year.forEach(el=>el.textContent=new Date().getFullYear());const nav=document.querySelector('#mainNavbar');if(nav){nav.querySelectorAll('.nav-link').forEach(a=>a.addEventListener('click',()=>{const collapsed=bootstrap.Collapse.getInstance(nav);if(collapsed)collapsed.hide()}))}
